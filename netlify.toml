@@ -8,6 +8,11 @@
   to = "/claude-skill.html"
   status = 200
 
+[[redirects]]
+  from = "/content-coach"
+  to = "/content-coach.html"
+  status = 200
+
 # SPA routing - redirect all routes to index.html
 [[redirects]]
   from = "/*"
